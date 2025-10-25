@@ -1,0 +1,9 @@
+E:\مجلد جديد\StudentRegistrationForm\bin\Debug\StudentRegistrationForm.exe.config
+E:\مجلد جديد\StudentRegistrationForm\bin\Debug\StudentRegistrationForm.exe
+E:\مجلد جديد\StudentRegistrationForm\bin\Debug\StudentRegistrationForm.pdb
+E:\مجلد جديد\StudentRegistrationForm\obj\Debug\StudentRegistrationForm.csprojAssemblyReference.cache
+E:\مجلد جديد\StudentRegistrationForm\obj\Debug\StudentRegistrationForm.frmRegistration.resources
+E:\مجلد جديد\StudentRegistrationForm\obj\Debug\StudentRegistrationForm.Properties.Resources.resources
+E:\مجلد جديد\StudentRegistrationForm\obj\Debug\StudentRegistrationForm.csproj.GenerateResource.cache
+E:\مجلد جديد\StudentRegistrationForm\obj\Debug\StudentRegistrationForm.exe
+E:\مجلد جديد\StudentRegistrationForm\obj\Debug\StudentRegistrationForm.pdb
